@@ -22,11 +22,11 @@ By using this repository and course, you acknowledge and agree that:
 
 <br>
 
-# Today's Tutorial [December 12, 2026]
-## Lesson 380: RP2350 ARM Assembler Course (Chapter 10: ARM Memory Access Instructions)
-This lesson will teach ARM memory access instructions within the MCU.
+# Today's Tutorial [December 13, 2026]
+## Lesson 381: RP2350 ARM Assembler Course (Chapter 11: ARM Branch Instructions)
+This lesson will teach ARM branch instructions within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-10.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-11.md) to read the lesson and see the code.
 
 <br>
 
