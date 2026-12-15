@@ -22,11 +22,11 @@ By using this repository and course, you acknowledge and agree that:
 
 <br>
 
-# Today's Tutorial [December 14, 2026]
-## Lesson 382: RP2350 ARM Assembler Course (Chapter 12: ARM Calls, Returns, and the Stack Frame)
-This lesson will teach ARM calls, returns and the stack frame within the MCU.
+# Today's Tutorial [December 15, 2026]
+## Lesson 383: RP2350 ARM Assembler Course (Chapter 13: Assembler Directives)
+This lesson will teach assembler directives within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-12.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-13.md) to read the lesson and see the code.
 
 <br>
 
