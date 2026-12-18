@@ -22,11 +22,11 @@ By using this repository and course, you acknowledge and agree that:
 
 <br>
 
-# Today's Tutorial [December 17, 2026]
-## Lesson 385: RP2350 ARM Assembler Course (Chapter 15: Sections, Memory Layout, and the Linker Script)
-This lesson will teach sections, memory layout, and the linker script within the MCU.
+# Today's Tutorial [December 18, 2026]
+## Lesson 386: RP2350 ARM Assembler Course (Chapter 16: System Registers and Coprocessor Interface)
+This lesson will teach system registers and coprocessor interface within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-15.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-16.md) to read the lesson and see the code.
 
 <br>
 
