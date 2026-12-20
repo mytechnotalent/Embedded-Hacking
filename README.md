@@ -22,11 +22,11 @@ By using this repository and course, you acknowledge and agree that:
 
 <br>
 
-# Today's Tutorial [December 19, 2026]
-## Lesson 387: RP2350 ARM Assembler Course (Chapter 17: Bit Manipulation Patterns)
-This lesson will teach bit manipulation patterns within the MCU.
+# Today's Tutorial [December 20, 2026]
+## Lesson 388: RP2350 ARM Assembler Course (Chapter 18: RP2350 Hardware Architecture)
+This lesson will teach RP2350 hardware architecture within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-17.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-18.md) to read the lesson and see the code.
 
 <br>
 
