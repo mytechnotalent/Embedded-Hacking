@@ -22,11 +22,11 @@ By using this repository and course, you acknowledge and agree that:
 
 <br>
 
-# Today's Tutorial [December 24, 2026]
-## Lesson 392: RP2350 ARM Assembler Course (Chapter 22: constants.s — Memory Addresses and Constants)
-This lesson will teach memory addresses and constants within the MCU.
+# Today's Tutorial [December 25, 2026]
+## Lesson 393: RP2350 ARM Assembler Course (Chapter 23: vector_table.s and stack.s — Boot Foundation)
+This lesson will teach the boot foundation within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-22.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-23.md) to read the lesson and see the code.
 
 <br>
 
