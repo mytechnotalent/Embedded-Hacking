@@ -22,7 +22,7 @@ By using this repository and course, you acknowledge and agree that:
 
 <br>
 
-# Today's Tutorial [December 29, 2026]
+# Today's Tutorial [December 30, 2026]
 ## Lesson 397: RP2350 ARM Assembler Course (Chapter 27: gpio.s Part 1 — GPIO_Config)
 This lesson will teach GPIO config within the MCU.
 
